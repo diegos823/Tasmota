@@ -87,8 +87,27 @@ Examples :
 // !!! Remember that your changes GOES AT THE BOTTOM OF THIS FILE right before the last #endif !!!
 */
 
+#endif  // _USER_CONFIG_OVERRIDE_H_
 
+#ifndef _USER_CONFIG_OVERRIDE_H_
+#define _USER_CONFIG_OVERRIDE_H_
 
+// Abilita bus I2C e driver specifici
+#ifndef USE_I2C
+#define USE_I2C
+#endif
 
+#ifndef USE_AHT2x
+#define USE_AHT2x
+#endif
+
+#ifndef USE_ENS160
+#define USE_ENS160
+#endif
+
+// Abilita modulo Berry wire (se vuoi leggerlo da script)
+#ifndef USE_BERRY_WIRE
+#define USE_BERRY_WIRE
+#endif
 
 #endif  // _USER_CONFIG_OVERRIDE_H_
